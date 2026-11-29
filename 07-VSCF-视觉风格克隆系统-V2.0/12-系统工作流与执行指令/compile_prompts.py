@@ -32,6 +32,26 @@ def validate(d):
     if not any(r['gene_type']=='adaptive' and not any(r['condition'].values()) for r in rules): raise ValueError('缺少通用自适应回退')
     return d
 
+def check_execution(x):
+    if not isinstance(x,dict) or set(x)!={'mode','reference_id','palette_policy','constraints'}: raise ValueError('非法 execution 字段')
+    if x['mode'] not in ('replica','layout_locked_transfer','adaptive_transfer'): raise ValueError('非法任务模式')
+    if x['palette_policy'] not in ('hue_locked','relationship_locked'): raise ValueError('非法配色策略')
+    if not isinstance(x['reference_id'],str) or not x['reference_id'].strip(): raise ValueError('缺少参考ID')
+    if not isinstance(x['constraints'],list) or not x['constraints']: raise ValueError('缺少任务约束')
+    ids=[]
+    for r in x['constraints']:
+        if not isinstance(r,dict) or set(r)!={'id','instruction'} or not isinstance(r['id'],str) or not r['id'].strip(): raise ValueError('非法任务约束ID')
+        v=r['instruction']
+        if not isinstance(v,dict) or set(v)!={'zh','en'} or not all(isinstance(s,str) and s.strip() for s in v.values()): raise ValueError('任务约束必须双语')
+        ids.append(r['id'])
+    if len(ids)!=len(set(ids)): raise ValueError('重复任务约束ID')
+    return x
+
+def execution_out(x,lang):
+    if lang=='zh':
+        return {'模式':x['mode'],'参考ID':x['reference_id'],'配色策略':x['palette_policy'],'约束':[{'编号':r['id'],'指令':r['instruction']['zh']} for r in x['constraints']]}
+    return {'mode':x['mode'],'reference_id':x['reference_id'],'palette_policy':x['palette_policy'],'constraints':[{'id':r['id'],'instruction':r['instruction']['en']} for r in x['constraints']]}
+
 def check_theme(t):
     for k in ('theme','subject','scene','required_features'):
         if not isinstance(t.get(k),dict) or not all(isinstance(t[k].get(l),str) and t[k][l].strip() for l in ('zh','en')): raise ValueError('主题双语字段不完整: '+k)
@@ -39,6 +59,7 @@ def check_theme(t):
     if not isinstance(t.get('aspect_ratio'),str) or not (t['aspect_ratio']=='unspecified' or re.fullmatch(r'[1-9]\d*:[1-9]\d*',t['aspect_ratio'])): raise ValueError('非法画幅')
     if not isinstance(t.get('conflicts'),list): raise ValueError('缺少冲突记录')
     if any(not isinstance(c,dict) or c.get('resolved') is not True or not isinstance(c.get('resolution'),str) or not c['resolution'].strip() for c in t['conflicts']): raise ValueError('存在未解决主题冲突；停止编译')
+    if 'execution' in t: check_execution(t['execution'])
     return t
 
 def matches(r,t):
@@ -69,6 +90,12 @@ def compile(d,t=None):
     for r in rules:
         assert text_rule(r) in short and text_rule(r) in natural
     manifest={'style_id':d['style_id'],'style_version':d['version'],'asset_status':d['status'],'mode':en['mode'],'included_rule_ids':ids,'excluded_rule_ids':[r['rule_id'] for r in d['rules'] if r['rule_id'] not in ids],'structural_checks':'pass','semantic_translation_review':'pending','visual_generation_validation':'not_run'}
+    if t is not None and 'execution' in t:
+        x=t['execution']; zh['任务执行']=execution_out(x,'zh'); en['execution']=execution_out(x,'en')
+        block='任务模式：'+x['mode']+'；参考ID：'+x['reference_id']+'；配色策略：'+x['palette_policy']+'。\n'+'\n'.join('['+r['id']+'] '+r['instruction']['zh'] for r in x['constraints'])+'\n'
+        short+=block; natural+='\n'+block
+        manifest['execution_mode']=x['mode']; manifest['execution_constraint_ids']=[r['id'] for r in x['constraints']]
+        assert manifest['execution_constraint_ids']==[r['编号'] for r in zh['任务执行']['约束']]==[r['id'] for r in en['execution']['constraints']]
     return zh,en,short,natural,manifest
 
 def main():

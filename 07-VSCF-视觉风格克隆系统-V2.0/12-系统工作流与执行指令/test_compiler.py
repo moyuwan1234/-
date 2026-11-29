@@ -22,4 +22,19 @@ class TestCompiler(unittest.TestCase):
     def test_fake_validation(self):
         self.d['status']='validated'; self.assertRaises(ValueError,validate,self.d)
     def test_draft(self): self.assertRaises(ValueError,compile,read(ROOT/'06-JSON结构化协议'/'通用JSON模板.json'))
+    def test_execution_propagation(self):
+        self.t['execution']={'mode':'layout_locked_transfer','reference_id':'REF-001','palette_policy':'relationship_locked','constraints':[{'id':'LAY-001','instruction':{'zh':'保持9:16和中心焦点','en':'Preserve 9:16 and central focus'}}]}
+        z,e,s,n,m=compile(self.d,self.t)
+        self.assertEqual(z['任务执行']['模式'],e['execution']['mode'])
+        self.assertEqual(m['execution_constraint_ids'],['LAY-001'])
+        for out in (s,n):
+            self.assertIn('LAY-001',out); self.assertIn('保持9:16和中心焦点',out); self.assertIn('REF-001',out)
+        self.assertEqual(e['execution']['constraints'][0]['instruction'],'Preserve 9:16 and central focus')
+    def test_execution_invalid(self):
+        self.t['execution']={'mode':'invalid','reference_id':'REF-001','palette_policy':'relationship_locked','constraints':[]}
+        self.assertRaises(ValueError,compile,self.d,self.t)
+    def test_execution_duplicate(self):
+        item={'id':'A','instruction':{'zh':'锁定','en':'Lock'}}
+        self.t['execution']={'mode':'replica','reference_id':'REF-001','palette_policy':'hue_locked','constraints':[item,copy.deepcopy(item)]}
+        self.assertRaises(ValueError,compile,self.d,self.t)
 if __name__=='__main__': unittest.main(verbosity=2)

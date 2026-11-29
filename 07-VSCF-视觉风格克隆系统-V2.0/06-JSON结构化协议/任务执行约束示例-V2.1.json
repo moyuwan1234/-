@@ -1,0 +1,35 @@
+{
+  "mode": "layout_locked_transfer",
+  "reference_id": "FRUIT-DREAM-reference-01",
+  "palette_policy": "relationship_locked",
+  "constraints": [
+    {
+      "id": "LAY-01",
+      "instruction": {
+        "zh": "9:16竖版；焦点位于中心附近偏下，保留参考满版遮挡与边缘裁切关系。",
+        "en": "9:16 portrait; keep the focal subject near the center, slightly below it, and preserve full-bleed overlap and edge cropping."
+      }
+    },
+    {
+      "id": "SCALE-01",
+      "instruction": {
+        "zh": "约20–30个可见蓝莓（含边缘裁切，参考目测的暂定范围）；避免少数超大果实主导画面。",
+        "en": "Approximately 20–30 visible blueberries including cropped ones (provisional visual estimate); avoid a few oversized fruits dominating."
+      }
+    },
+    {
+      "id": "SUB-01",
+      "instruction": {
+        "zh": "仅生成蓝莓和小兔子为主要内容；不得继承猫、樱桃或非请求旧主题。",
+        "en": "Use blueberries and a small rabbit as the main content; exclude cats, cherries and unrequested previous themes."
+      }
+    },
+    {
+      "id": "FIN-01",
+      "instruction": {
+        "zh": "保持粗放不透明笔触、极简五官和稚拙平面造型，不自动写实化。",
+        "en": "Preserve rough opaque brush marks, minimal facial symbols and naive flat forms; no automatic realism."
+      }
+    }
+  ]
+}
