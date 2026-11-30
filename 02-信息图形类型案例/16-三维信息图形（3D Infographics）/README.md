@@ -31,3 +31,8 @@
 - [编目型](../../01-信息图形数据逻辑/03-%E7%BC%96%E7%9B%AE%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md)
 
 [返回案例目录](../README.md) · [案例索引](../案例索引.md)
+
+## 批量案例证据补充（2026-11-30）
+
+- [CASE-0005｜A–E案例](../05-%E6%B5%81%E7%A8%8B%E5%9B%BE%E5%9E%8B%EF%BC%88Process%20Infographics%EF%BC%89/README.md#case-0005-ae)：等距工位与设备场景组织生产流程，三维体积不编码统计量。
+- [CASE-0006｜A–E案例](../05-%E6%B5%81%E7%A8%8B%E5%9B%BE%E5%9E%8B%EF%BC%88Process%20Infographics%EF%BC%89/README.md#case-0006-ae)：等距任务场景及折返路径；阶段顺序与几何距离分离。

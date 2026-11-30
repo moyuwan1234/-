@@ -73,3 +73,11 @@
 | CASE-0004 | [混合型｜冰球竞技成绩](../01-%E6%B7%B7%E5%90%88%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Mixed%20Charts%EF%BC%89/README.md#case-0004) | 图面3个Lady Byng奖杯、2个Art Ross奖杯、7个帽子图符与数字一一对应，重复计数证据明确 | 确认局部ISOTYPE式计数表达；历史方法来源、原图归档版本待核，保留候选 |
 
 [返回ISOTYPE标签说明](./README.md) · [返回总案例索引](../%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)
+
+
+## 批量案例方法边界（2026-11-30）
+
+- [PPT03-P31-01｜摩天楼高度比较](../10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Single%20chart%EF%BC%89/README.md#ppt03-p31-01-ae)：100格方格阵列有56/44单位化计量证据；属于单位图/华夫图式表达，是否符合系统化象形语言及ISOTYPE归属待核，不直接赋予正式标签。
+- [PPT03-P30-02｜芬兰熊密度](../09-%E5%B1%82%E7%BA%A7%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Hierarchical%20Infographics%EF%BC%89/README.md#ppt03-p30-02-ae)：熊形图符拼合国土轮廓，色彩编码密度等级，图符大小不统一、无一符一熊声明，不可数图符推算总量。
+- [CASE-0009｜大学教席男女比例](../10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Single%20chart%EF%BC%89/README.md#case-0009-ae)：人物拉伸表达100%构成比例，属于图形化堆叠柱，不是等大重复计量。
+- 其他场景图标、品牌标志与摄影均先作语义编码；无可靠计量证据不确认ISOTYPE。

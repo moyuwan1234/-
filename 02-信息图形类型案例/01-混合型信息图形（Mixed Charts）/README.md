@@ -285,3 +285,10 @@ ISOTYPE证据：图中3、2、7与对应图符数量一致，可确认局部使�
 关联：[ISOTYPE方法标签](../%E6%A0%87%E7%AD%BE-ISOTYPE%EF%BC%88%E5%9F%BA%E7%A1%80%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%BC%8F%EF%BC%89/README.md#isotype-case-index)、[编目型数据逻辑](../../01-信息图形数据逻辑/03-编目型信息图形概念定义.md)、[编年型数据逻辑](../../01-信息图形数据逻辑/01-编年型信息图形概念定义.md)、[统计图形库](../../04-统计图形分析/01-统计图形库/README.md)。
 
 修订记录：2026-11-30，新增CASE-0004的A–E研究及跨案例方法，记录原图上传限制与候选PNG状态；保持每分类仅一个README。
+
+## 批量案例证据补充（2026-11-30）
+
+- [PPT03-P27-01｜A–E案例](../06-%E6%AF%94%E8%BE%83%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Comparison%20Infographics%EF%BC%89/README.md#ppt03-p27-01-ae)：家庭生活截面结合场景与多指标统计。
+- [CASE-0008｜A–E案例](../07-%E5%9C%B0%E6%A0%87%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Location%20Infographics%EF%BC%89/README.md#case-0008-ae)：地图、问卷、折线与利益相关者网络组成问题论证。
+- [PPT03-P29-02｜A–E案例](../08-%E5%9B%BE%E7%89%87%E5%BC%8F%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Photo-graphic%20Infographics%EF%BC%89/README.md#ppt03-p29-02-ae)：照片填充的柱形、人员总量和多专题统计。
+- [PPT03-P31-01｜A–E案例](../10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Single%20chart%EF%BC%89/README.md#ppt03-p31-01-ae)：高度、地图、方格构成和用途环图组合，严格意义具有混合特征。
