@@ -67,3 +67,7 @@
 ## 关联案例补充（2026-11-30）
 
 - [PPT03-P24-01｜BAUHAUS建筑历程](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/PPT03-P24-01-BAUHAUS-%E5%BB%BA%E7%AD%91%E5%8E%86%E7%A8%8B-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：以开放环形时间轴为主，外围建筑作品按年份和属性编目，与编年+编目混合结构相关；主归档时间轴型，不重复存图。
+
+## 案例证据补充（2026-11-30）
+
+- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0002-QUEZON-CITY-HISTORY-%E5%A5%8E%E6%9D%BE%E5%B8%82%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：历史事件与地标条目在时间轴式骨架内组织，但年份逆序，属于编年意图与编目结合的顺序缺陷反例，需核验后重排。

@@ -43,3 +43,7 @@
 ## 关联案例补充（2026-11-30）
 
 - [PPT03-P24-01｜BAUHAUS建筑历程](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/PPT03-P24-01-BAUHAUS-%E5%BB%BA%E7%AD%91%E5%8E%86%E7%A8%8B-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：中央黑白肖像和外围建筑摄影形成视觉锚点及作品条目，主结构为编年时间轴，不因照片面积大而改变主类型。
+
+## 案例证据补充（2026-11-30）
+
+- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0002-QUEZON-CITY-HISTORY-%E5%A5%8E%E6%9D%BE%E5%B8%82%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：摄影拼贴、蓝色偏移图像与地标照片增强主题识别；其主要组织形式仍为时间轴式图文列表，非重复计量图符。
