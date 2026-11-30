@@ -47,3 +47,7 @@
 ## 案例证据补充（2026-11-30）
 
 - [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0002-QUEZON-CITY-HISTORY-%E5%A5%8E%E6%9D%BE%E5%B8%82%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：摄影拼贴、蓝色偏移图像与地标照片增强主题识别；其主要组织形式仍为时间轴式图文列表，非重复计量图符。
+
+## 案例证据补充（2026-11-30）
+
+- [CASE-0003｜皇家车站酒店历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0003-ROYAL-STATION-HOTEL-%E7%9A%87%E5%AE%B6%E8%BD%A6%E7%AB%99%E9%85%92%E5%BA%97%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：中央历史档案和红黑影像建立酒店主题背景，照片及文献承担语义、情境与潜在证据功能，不表示定量权重；主类型为U形时间轴。
