@@ -25,6 +25,6 @@
 | --- | --- | --- | --- | --- |
 | 待录入 | 待核验 | 待定 | 待核验 | 待分析 |
 
-与[02目录的ISOTYPE标签案例索引](../../02-信息图形类型案例/%E6%A0%87%E7%AD%BE-ISOTYPE%EF%BC%88%E5%9F%BA%E7%A1%80%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%BC%8F%EF%BC%89/ISOTYPE%E6%A0%87%E7%AD%BE%E6%A1%88%E4%BE%8B%E7%B4%A2%E5%BC%95.md)互相引用。真实作品保留原案例编号，避免重复保存图片；版权未明确时仅保存出处链接。
+与[02目录的ISOTYPE标签案例索引](../../02-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E7%B1%BB%E5%9E%8B%E6%A1%88%E4%BE%8B/%E6%A0%87%E7%AD%BE-ISOTYPE%EF%BC%88%E5%9F%BA%E7%A1%80%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%BC%8F%EF%BC%89/README.md#isotype-case-index)互相引用。真实作品保留原案例编号，避免重复保存图片；版权未明确时仅保存出处链接。
 
 [返回ISOTYPE研究首页](../README.md)

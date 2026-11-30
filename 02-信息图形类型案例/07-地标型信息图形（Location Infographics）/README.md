@@ -34,4 +34,4 @@
 
 ## 案例证据补充（2026-11-30）
 
-- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0002-QUEZON-CITY-HISTORY-%E5%A5%8E%E6%9D%BE%E5%B8%82%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：建筑与地点照片提供地理语义，但没有地图或坐标编码；作为城市地标编目辅助案例关联，非地理图形主分类。
+- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/README.md#case-0002)：建筑与地点照片提供地理语义，但没有地图或坐标编码；作为城市地标编目辅助案例关联，非地理图形主分类。

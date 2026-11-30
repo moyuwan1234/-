@@ -27,11 +27,11 @@
 
 ## 关联案例补充
 
-- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/PPT03-P23-02-LOS-CUATRO-GENIOS-%E6%8A%AB%E5%A4%B4%E5%A3%AB%E4%B9%90%E9%98%9F%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：大幅中央黑白拼贴为主题锚点，照片辅助语义和阅读；主要信息仍由文字条目和列表组织。
+- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-02)：大幅中央黑白拼贴为主题锚点，照片辅助语义和阅读；主要信息仍由文字条目和列表组织。
 
 ## 关联案例补充
 
-- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/PPT03-P23-01-%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E5%AF%B9%E5%BD%93%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E7%9A%84%E5%BD%B1%E5%93%8D-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：黑白网点摄影拼贴与红色几何图形建立主题锚点，周围文字与统计模块承担主要信息表达。
+- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-01)：黑白网点摄影拼贴与红色几何图形建立主题锚点，周围文字与统计模块承担主要信息表达。
 
 ## 相关数据逻辑（跨目录链接）
 
@@ -42,12 +42,12 @@
 
 ## 关联案例补充（2026-11-30）
 
-- [PPT03-P24-01｜BAUHAUS建筑历程](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/PPT03-P24-01-BAUHAUS-%E5%BB%BA%E7%AD%91%E5%8E%86%E7%A8%8B-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：中央黑白肖像和外围建筑摄影形成视觉锚点及作品条目，主结构为编年时间轴，不因照片面积大而改变主类型。
+- [PPT03-P24-01｜BAUHAUS建筑历程](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/README.md#ppt03-p24-01)：中央黑白肖像和外围建筑摄影形成视觉锚点及作品条目，主结构为编年时间轴，不因照片面积大而改变主类型。
 
 ## 案例证据补充（2026-11-30）
 
-- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0002-QUEZON-CITY-HISTORY-%E5%A5%8E%E6%9D%BE%E5%B8%82%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：摄影拼贴、蓝色偏移图像与地标照片增强主题识别；其主要组织形式仍为时间轴式图文列表，非重复计量图符。
+- [CASE-0002｜奎松市历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/README.md#case-0002)：摄影拼贴、蓝色偏移图像与地标照片增强主题识别；其主要组织形式仍为时间轴式图文列表，非重复计量图符。
 
 ## 案例证据补充（2026-11-30）
 
-- [CASE-0003｜皇家车站酒店历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/CASE-0003-ROYAL-STATION-HOTEL-%E7%9A%87%E5%AE%B6%E8%BD%A6%E7%AB%99%E9%85%92%E5%BA%97%E5%8E%86%E5%8F%B2-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：中央历史档案和红黑影像建立酒店主题背景，照片及文献承担语义、情境与潜在证据功能，不表示定量权重；主类型为U形时间轴。
+- [CASE-0003｜皇家车站酒店历史](../03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/README.md#case-0003)：中央历史档案和红黑影像建立酒店主题背景，照片及文献承担语义、情境与潜在证据功能，不表示定量权重；主类型为U形时间轴。

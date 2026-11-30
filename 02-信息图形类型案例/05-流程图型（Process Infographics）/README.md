@@ -27,7 +27,7 @@
 
 ## 关联案例补充
 
-- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/PPT03-P23-01-%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E5%AF%B9%E5%BD%93%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E7%9A%84%E5%BD%B1%E5%93%8D-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：右侧Phase 1–4通过圆角框及箭头表示方案步骤，属于局部流程；非等比例时间轴，方案可行性待核。
+- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-01)：右侧Phase 1–4通过圆角框及箭头表示方案步骤，属于局部流程；非等比例时间轴，方案可行性待核。
 
 ## 相关数据逻辑（跨目录链接）
 
