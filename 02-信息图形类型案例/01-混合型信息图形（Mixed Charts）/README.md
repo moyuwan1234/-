@@ -50,6 +50,10 @@
 
 - [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/PPT03-P23-02-LOS-CUATRO-GENIOS-%E6%8A%AB%E5%A4%B4%E5%A3%AB%E4%B9%90%E9%98%9F%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：多种图表与文本、合成肖像并存，主组织为人物与作品条目，故主归档文字型／列表型，混合型为辅。
 
+## 关联案例补充
+
+- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/PPT03-P23-01-%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E5%AF%B9%E5%BD%93%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E7%9A%84%E5%BD%B1%E5%93%8D-%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90.md)：饼图、数字、摄影拼贴和流程图共同服务论证；主类型仍为文字／列表型，混合型为辅。
+
 ## 相关数据逻辑（跨目录链接）
 
 - [编年型](../../01-信息图形数据逻辑/01-编年型信息图形概念定义.md)
