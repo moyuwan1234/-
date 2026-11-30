@@ -292,3 +292,7 @@ ISOTYPE证据：图中3、2、7与对应图符数量一致，可确认局部使�
 - [CASE-0008｜A–E案例](../07-%E5%9C%B0%E6%A0%87%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Location%20Infographics%EF%BC%89/README.md#case-0008-ae)：地图、问卷、折线与利益相关者网络组成问题论证。
 - [PPT03-P29-02｜A–E案例](../08-%E5%9B%BE%E7%89%87%E5%BC%8F%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Photo-graphic%20Infographics%EF%BC%89/README.md#ppt03-p29-02-ae)：照片填充的柱形、人员总量和多专题统计。
 - [PPT03-P31-01｜A–E案例](../10-%E5%8D%95%E4%B8%80%E5%9B%BE%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Single%20chart%EF%BC%89/README.md#ppt03-p31-01-ae)：高度、地图、方格构成和用途环图组合，严格意义具有混合特征。
+
+## 剩余案例研究补充（2026-11-30）
+
+- [PPT03-P36-01｜连线版](../15-%E7%BC%96%E5%B9%B4%E5%9B%BE%2B%E7%BC%96%E7%9B%AE%E6%B7%B7%E5%90%88%E5%9B%BE/README.md#ppt03-p36-01-ae)与[环形版](../15-%E7%BC%96%E5%B9%B4%E5%9B%BE%2B%E7%BC%96%E7%9B%AE%E6%B7%B7%E5%90%88%E5%9B%BE/README.md#ppt03-p36-02-ae)：年度分类关系、地理分布及条形汇总结合；标题中的年度不能证明编年型。
