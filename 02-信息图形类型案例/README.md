@@ -7,7 +7,7 @@
 | 编号 | 类型目录 | 页码 | 图片对象数 |
 |---|---|---|---:|
 | 01 | [混合型信息图形（Mixed Charts）](./01-%E6%B7%B7%E5%90%88%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Mixed%20Charts%EF%BC%89/README.md) | 22 | 25 |
-| 02 | [文字型／列表型信息图形（Informational - List Infographics）](./02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md) | 23 | 19 |
+| 02 | [文字型／列表型信息图形（Informational - List Infographics）](./02-%E6%96%87%E6%9C%AC%E5%8F%AF%E8%A7%86%E5%8C%96/README.md) | 23 | 19 |
 | 03 | [时间轴型信息图形（Timeline Infographics）](./03-%E6%97%B6%E9%97%B4%E8%BD%B4%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Timeline%20Infographics%EF%BC%89/README.md) | 24 | 23 |
 | 04 | [示意图型（How-to Infographics）](./04-%E7%A4%BA%E6%84%8F%E5%9B%BE%E5%9E%8B%EF%BC%88How-to%20Infographics%EF%BC%89/README.md) | 25 | 20 |
 | 05 | [流程图型（Process Infographics）](./05-%E6%B5%81%E7%A8%8B%E5%9B%BE%E5%9E%8B%EF%BC%88Process%20Infographics%EF%BC%89/README.md) | 26 | 20 |

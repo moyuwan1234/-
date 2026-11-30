@@ -1,4 +1,6 @@
-# 文字型／列表型信息图形（Informational - List Infographics）
+# 文本可视化（Informational / List Infographics）
+
+> 分类目录已更名为「02-文本可视化」，保留原课件术语及既有研究内容；与11-文字可视化型（Visualized Text）仍为独立分类。
 
 来源：用户上传《第三讲-信息图形类型学(1).pptx》第 23 页，3-6 常用信息图形种类。中文译名补充处以 PPT 英文原名为准；路径中的斜线改用全角或连字符。
 

@@ -48,11 +48,11 @@
 
 ## 关联案例补充
 
-- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-02)：多种图表与文本、合成肖像并存，主组织为人物与作品条目，故主归档文字型／列表型，混合型为辅。
+- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E6%9C%AC%E5%8F%AF%E8%A7%86%E5%8C%96/README.md#ppt03-p23-02)：多种图表与文本、合成肖像并存，主组织为人物与作品条目，故主归档文字型／列表型，混合型为辅。
 
 ## 关联案例补充
 
-- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-01)：饼图、数字、摄影拼贴和流程图共同服务论证；主类型仍为文字／列表型，混合型为辅。
+- [PPT03-P23-01｜现代科技对当代青少年的影响](../02-%E6%96%87%E6%9C%AC%E5%8F%AF%E8%A7%86%E5%8C%96/README.md#ppt03-p23-01)：饼图、数字、摄影拼贴和流程图共同服务论证；主类型仍为文字／列表型，混合型为辅。
 
 ## 相关数据逻辑（跨目录链接）
 

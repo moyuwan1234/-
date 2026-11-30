@@ -80,7 +80,7 @@
 
 ## 关联案例补充
 
-- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E5%AD%97%E5%9E%8B%EF%BC%8F%E5%88%97%E8%A1%A8%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%EF%BC%88Informational%20-%20List%20Infographics%EF%BC%89/README.md#ppt03-p23-02)：中下部以年份节点和头部小图构成局部编年序列；全图主逻辑为编目，不归为纯时间轴型。
+- [PPT03-P23-02｜LOS CUATRO GENIOS / THE BEATLES](../02-%E6%96%87%E6%9C%AC%E5%8F%AF%E8%A7%86%E5%8C%96/README.md#ppt03-p23-02)：中下部以年份节点和头部小图构成局部编年序列；全图主逻辑为编目，不归为纯时间轴型。
 
 ## 相关数据逻辑（跨目录链接）
 
