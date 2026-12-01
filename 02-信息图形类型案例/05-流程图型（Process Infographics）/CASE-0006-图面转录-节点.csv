@@ -1,0 +1,7 @@
+case_id,node_id,display_order,label,evidence_status
+CASE-0006,N1,1,注册,既有图面转录待复核
+CASE-0006,N2,2,商业模式,既有图面转录待复核
+CASE-0006,N3,3,设计,既有图面转录待复核
+CASE-0006,N4,4,装备,既有图面转录待复核
+CASE-0006,N5,5,开业准备,既有图面转录待复核
+CASE-0006,N6,6,开业,既有图面转录待复核

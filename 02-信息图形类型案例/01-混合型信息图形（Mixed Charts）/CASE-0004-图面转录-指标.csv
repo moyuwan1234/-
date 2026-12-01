@@ -1,0 +1,9 @@
+case_id,scope,grouping,metric,value,unit,evidence_status
+CASE-0004,2012-13,total,points,60,points,既有图面转录待复核
+CASE-0004,2012-13,scoring,assists,43,count,既有图面转录待复核
+CASE-0004,2012-13,scoring,goals,17,count,既有图面转录待复核
+CASE-0004,2012-13,venue,away_points,26,points,既有图面转录待复核
+CASE-0004,2012-13,venue,home_points,34,points,既有图面转录待复核
+CASE-0004,career,award,Lady Byng,3,count,既有图面转录待复核
+CASE-0004,career,award,Art Ross,2,count,既有图面转录待复核
+CASE-0004,career,performance,hat_tricks,7,count,既有图面转录待复核

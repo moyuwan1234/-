@@ -107,3 +107,45 @@
 - [地理型](../../01-信息图形数据逻辑/05-%E5%9C%B0%E7%90%86%E5%9B%BE%E5%BD%A2%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E6%A6%82%E5%BF%B5%E5%AE%9A%E4%B9%89.md)
 
 注：第 3 页的课件明确写明编年型单向、不可逆、顺序排列，单维为主，线性编码高度可变；第 6 页写明层级各级可包含多个关键数据，线性编码高度可变。第 14–16 页若看不出字母序，则保留课件章节归类，同时标为待验证，不强行推断。
+
+## 2026-12-01｜案例规则复核与设计方法（V4适配）
+
+**分类与制作约束：**课件教学归类为历史记录，不等于主逻辑判定；保留页码与观察，按75条复核台账逐项检查，不确定处保留候选。
+
+| 原案例编号 | 主逻辑候选 | 原子表字段建议（多实体/关系拆分） | 专项校验点 |
+|---|---|---|---|
+| PPT03-P01-01 | 层级型 | language_id、parent_id、name、region_id | 语言树分支为主；地图仅辅助定位，核验分类体系而非区域大小 |
+| PPT03-P02-01 | 编年型 | event_id、year、event_label | 年份节点确定序列；间隔是否等时间待核 |
+| PPT03-P02-02 | 层级型 | level_id、rank、need_label | 需求分级；面积不表示人口比例 |
+| PPT03-P02-03 | 编年型 | artist_id、start_year、end_year、work_id、year | 生涯时段与作品时间定位；色块大小未必为数量 |
+| PPT03-P02-04 | 字母表型 | entry_id、letter、term、description | 按字母检索；字母索引不是步骤 |
+| PPT03-P02-05 | 编目型 | country_id、indicator、value、unit、period | 国家轮廓用于横向对照；面积比例及口径待核，地图未必空间主轴 |
+| PPT03-P03-01 | 编年型 | stage_id、order_key、start_time、end_time | 连续色带阶段先后；弯曲长度不能替代时间刻度 |
+| PPT03-P04-01 | 编年型 | event_id、date、event_type、order_key | 环形时间节点；核验角度是否等时间 |
+| PPT03-P05-01 | 编年型 | event_id、date、event_type、order_key | 折返时间轴；转向及不同颜色不改变真实顺序 |
+| PPT03-P06-01 | 层级型 | taxon_id、parent_id、period_id | 分支谱系为主；地质年代辅，历史图不视为现代分类事实 |
+| PPT03-P07-01 | 编年型 | period_id、start_time、end_time、taxon_id | 地质时期先后；画面上下位置不可直接推断等级 |
+| PPT03-P07-02 | 编年型 | period_id、start_time、end_time、scene_id、fossil_id | 分期组织生态与化石；地图、分类为局部辅助 |
+| PPT03-P08-01 | 层级型 | taxon_id、parent_id、divergence_time | 共同祖先及分支；时间刻度辅助，线长无比例说明不量化 |
+| PPT03-P09-01 | 地理图型 | region_id、geometry_id、period、metric、value、denominator | 空间区划色阶；地区指标为编目嵌套，分母与时间待核 |
+| PPT03-P10-01 | 层级型 | taxon_id、parent_id、label | 谱系分支不是平行分类；旧图科学观点需历史语境 |
+| PPT03-P11-01 | 编年型 | work_id、year、artist_id、dimension_value、unit | 年份定位作品；图形面积是否映射尺寸待核 |
+| PPT03-P11-02 | 编目型 | person_id、occupation_id、region_id、time_key | 属性关系为初判；若全图时间贯通则改编年，连接带不必为流量 |
+| PPT03-P12-01 | 编目型 | category_id、record_id、metric、value、unit | 放射分组；角度、半径、面积需分开核对 |
+| PPT03-P13-01 | 层级型 | part_id、parent_id、dimension、unit、position_id | 部件包含为初判；严格空间主旨则改地理，尺寸不从像素推断 |
+| PPT03-P13-02 | 层级型 | genre_id、parent_id、relation_type | 分类网络候选层级；若无父子方向则改编目，不把线作定量 |
+| PPT03-P14-01 | 地理图型 | part_id、position_id、label、image_id | 照片空间标注为初判；若部件包含为主改层级，未见字母索引 |
+| PPT03-P14-02 | 编目型 | symbol_id、category_id、name、graphic_id | 符号目录；只有明确检索排序才改字母表 |
+| PPT03-P15-01 | 编年型 | zodiac_id、cycle_order、label | 生肖循环序列候选；若无固定顺序证据改编目 |
+| PPT03-P15-02 | 编目型 | item_id、category_id、label、order_key | 放射条目按语义编目候选；字母顺序未证 |
+| PPT03-P16-01 | 编目型 | item_id、category_id、label、graphic_id | 重复图形目录；词项索引与单位计量需核验 |
+| PPT03-P17-01 | 地理图型 | landmark_id、location_key、region_id、label | 地标实际位置；地点属性编目嵌套，底图精度待核 |
+| PPT03-P18-01 | 编目型 | mountain_id、height、unit、region_id | 山峰对照；若按真实地形位置组织才改地理 |
+| PPT03-P18-02 | 编目型 | waterbody_id、type、length_or_area、unit | 形态分类对比；不同量纲分表，地理名称不自动构成地理型 |
+| PPT03-P19-01 | 编目型 | mountain_id、height、unit、rank | 统一高度尺度；若核心严格等级排行才改层级 |
+| PPT03-P20-01 | 地理图型 | route_id、segment_id、geometry_id、category_id | 实际河道位置及路径；河段属性编目嵌套，颜色非自动流量 |
+| PPT03-P20-02 | 地理图型 | route_id、segment_id、geometry_id、category_id | 空间路径与图例；与图1保留独立版本 |
+| PPT03-P21-01 | 地理图型 | scenario_id、city_id、geometry_id、extent_id | 地图场景比较；类别对照嵌套，统一投影尺度 |
+| PPT03-P21-02 | 地理图型 | region_id、geometry_id、category_id、metric | 区域色与外围图；独立专题数据组数待核 |
+
+以上基于现有记录，不把字段建议当作真实数据；保留原图路径、旧分类和证据状态。人工确认后才定稿；轮盘评分尚未进行。[全库逐项修订](../75条案例逐项规则修订.md)｜[人工诊断模板](../../08-信息轮盘测定/01-信息轮盘测定表与诊断模板.md)。

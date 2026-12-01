@@ -1,0 +1,5 @@
+case_id,pair_id,category,percentage,university_id,period,evidence_status
+CASE-0009,example_1,male,93.22,,,既有图面转录待复核
+CASE-0009,example_1,female,6.78,,,既有图面转录待复核
+CASE-0009,example_2,male,66.67,,,既有图面转录待复核
+CASE-0009,example_2,female,33.33,,,既有图面转录待复核
