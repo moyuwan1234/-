@@ -1,0 +1,7 @@
+case_or_project_id,version,stage,axis,left_pole,left_score_1_5,right_pole,right_score_1_5,evidence,human_judgment,reviewer,review_date,status
+,,,1,抽象,,模拟,,,,,,待人工评审
+,,,2,实用,,修饰,,,,,,待人工评审
+,,,3,致密,,稀疏,,,,,,待人工评审
+,,,4,多维,,一维,,,,,,待人工评审
+,,,5,创新,,通用,,,,,,待人工评审
+,,,6,简洁,,冗余,,,,,,待人工评审

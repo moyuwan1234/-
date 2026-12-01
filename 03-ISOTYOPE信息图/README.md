@@ -19,3 +19,7 @@ ISOTYPE 是可跨多种信息图形类型使用的基础设计方式，不是本
 目录路径按用户指定拼写 ISOTYOPE；正文和研究标签统一采用标准术语 ISOTYPE。历史文献已列初步资料入口；具体案例和实践结果后续补充。
 
 [返回首页](../README.md)
+
+## 2026-12-01 参考框架修订（现行增量规则）
+
+ISOTYPE是独立信息转译方法，不是第六基础逻辑或市场标签。区分方法级（统一图符、语义、组合、可核验重复单位）与视觉借鉴（造型一致但无可核验数据语法），也不等同于ISO公共标志。单位图符等尺寸重复、余数及舍入说明、文字图例协同。阶段06选型、08精确图符生产，复用现有[02方法案例索引](../02-信息图形类型案例/%E6%A0%87%E7%AD%BE-ISOTYPE%EF%BC%88%E5%9F%BA%E7%A1%80%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%BC%8F%EF%BC%89/README.md#isotype-case-index)，不复制图。参考：[ISOTYPE概念与方法](https://github.com/fengbaifan/Infographic-Style-Repository/tree/2abe5e6da4ee0475b5ebc3ef3e1b3e2c5ac969e8/03-ISOTYPE信息图)。保留旧目录名称及文档。
