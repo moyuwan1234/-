@@ -1,0 +1,20 @@
+{
+  "id": "HLSD-TRIAL-01",
+  "status": "original project hypothesis, not a verified reference-derived clone",
+  "style_identity": "restrained Chinese editorial food atlas, flat hand-painted gouache and ink",
+  "palette": "muted warm cream, ochre, pale brown, gray green; natural subject colors; category encoding remains in layout",
+  "lighting": "soft upper-left diffuse light, minimal contact shadow",
+  "composition": "consistent three-quarter overhead view, isolated centered objects, equal bounds",
+  "scale": "equal optical weight, vessels support food, no quantitative size encoding",
+  "shape_line": "clean organic contours, fine dark ink and sparse inner lines",
+  "edges": "crisp focal contour, lightly softened color blocks",
+  "finish": "uniform detail level, retain identifying traits",
+  "texture": "subtle low-noise gouache grain inside object only",
+  "subject_scene": "isolated food or vessel; no people or scenes; no invented undocumented forms",
+  "density": "low detail noise suitable for compact cards",
+  "anchor": "recognizable silhouette",
+  "tension": "organic hand-painted forms versus precise modular grid",
+  "typography": "all text typeset independently outside generated illustrations",
+  "geometry": "54 by 40 logical pixel target box, equal optical weight, no quantitative scaling",
+  "negative": "no photography, 3D plastic gloss, heavy vintage staining, ornate frames, garbled text, invented historical forms"
+}
